@@ -27,3 +27,7 @@ The BMRM profiling notebook's final `report = {...}` block was supplied as Markd
 ## Appropriate reproducibility statement
 
 This is a curated collection of implementation and evaluation workflows, with selected configurations linked to manuscript outputs by saved evidence. It is not yet a verified end-to-end release reproducing every table from raw data. Final provenance, missing analysis programs and full historical environment records should be supplied before making a stronger claim.
+
+## Separate manuscript results folder
+
+The results folder contains figures and table images extracted directly from the supplied clean manuscript. Its sources.json records the exact PDF hash and source pages. These assets match the supplied manuscript visually and numerically by direct extraction; this does not verify that the packaged workflows regenerate them. Notebook outputs remain cleared.

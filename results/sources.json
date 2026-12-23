@@ -1,0 +1,95 @@
+{
+  "source_filename": "Clear Copy_BMRM.Access-2026-40188(1).pdf",
+  "source_sha256": "c5c4aff506e750b86e98fef1d68b33746dedaf6ae18852234d6c9bc82f0754f8",
+  "method": "Figures extracted from embedded manuscript images; tables rendered directly from PDF regions at 300 dpi. No experiment reruns or manually reconstructed metric values.",
+  "assets": [
+    {
+      "file": "figures/correlation_difference_heatmaps.png",
+      "manuscript_item": "Figure 4",
+      "page": 12,
+      "title": "Pearson and Spearman correlation difference heatmaps",
+      "caption": "FIGURE 4: Pearson and Spearman correlation difference heatmaps for balanced real and synthetic datasets. Panels (a)-(c) show Pearson correlation differences for normal, attack, and overall balanced datasets, respectively. Panels (d)-(f) show the corresponding Spearman correlation differences. Darker regions indicate lower absolute correlation differences and therefore stronger preservation of inter-feature dependencies. For readability, Pearson differences are visually capped at 0.20 and Spearman differences at 0.50; values above these thresholds are saturated.",
+      "extraction": "embedded raster image",
+      "sha256": "90c0a8de71512faee887ba5b6f58fdca2c22567a8edd54f3106aa9ab474587cf"
+    },
+    {
+      "file": "figures/pca_tsne_real_synthetic.png",
+      "manuscript_item": "Figure 5",
+      "page": 13,
+      "title": "PCA and t-SNE visualization of real and synthetic data",
+      "caption": "FIGURE 5: Dimensionality reduction visualization of balanced real and synthetic datasets. Panels (a)-(c) show PCA projections for normal, attack, and overall balanced datasets, respectively. Panels (d)-(f) show the corresponding t-SNE projections. Strong overlap and mixing between real and synthetic samples indicate that the generated synthetic data preserves both the global feature-space structure and local neighborhood patterns of the real dataset.",
+      "extraction": "embedded raster image",
+      "sha256": "815a8e539957b0128264243501024608e8aee9a383965f6281620c7bee85a982"
+    },
+    {
+      "file": "tables/sdv_quality_evaluation.png",
+      "manuscript_item": "Table 8",
+      "page": 12,
+      "title": "SDV-based quality evaluation",
+      "extraction": "direct PDF crop at 300 dpi, including caption and available notes",
+      "crop_pdf_points": [
+        32,
+        469,
+        282,
+        551
+      ],
+      "sha256": "3a04c2b93e67772c6dc1aedaf881f076d71c6d4dbf334a0004938a585d4b4f77"
+    },
+    {
+      "file": "tables/ids_bmrm_augmentation.png",
+      "manuscript_item": "Table 12",
+      "page": 15,
+      "title": "RF IDS performance using BMRM augmentation",
+      "extraction": "direct PDF crop at 300 dpi, including caption and available notes",
+      "crop_pdf_points": [
+        32,
+        157,
+        544,
+        318
+      ],
+      "sha256": "d895070dea202db242e86a47f0a3b8894d441096557e5548bf7b9d09b7391f98"
+    },
+    {
+      "file": "tables/generator_comparison_real_test.png",
+      "manuscript_item": "Table 14",
+      "page": 17,
+      "title": "Generator comparison on real test records",
+      "extraction": "direct PDF crop at 300 dpi, including caption and available notes",
+      "crop_pdf_points": [
+        32,
+        216,
+        544,
+        358
+      ],
+      "sha256": "3bfecc17d317750c29fb03f4bdadf4d0f356c4d75b6d6a6d0472e242cfa12455"
+    },
+    {
+      "file": "tables/reconstruction_partition_ablation.png",
+      "manuscript_item": "Table 16",
+      "page": 17,
+      "title": "Reconstruction and partition configuration comparison",
+      "extraction": "direct PDF crop at 300 dpi, including caption and available notes",
+      "crop_pdf_points": [
+        32,
+        482,
+        544,
+        574
+      ],
+      "sha256": "998eb0facaaae81dc9bccd63feec18b85bef52cd31ea03baf028fd836044c0dd"
+    },
+    {
+      "file": "tables/bmrm_vs_random_resampling.png",
+      "manuscript_item": "Table 17",
+      "page": 18,
+      "title": "Balanced BMRM versus random resampling",
+      "extraction": "direct PDF crop at 300 dpi, including caption and available notes",
+      "crop_pdf_points": [
+        99,
+        53,
+        478,
+        201
+      ],
+      "sha256": "6e9d2bcdebf0b37ced4edbfde3f96cfc92903645684f818c60a70be07295cad2"
+    }
+  ]
+}
