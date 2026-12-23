@@ -22,9 +22,7 @@ Submitted to IEEE Access - Under revision. Publication and DOI details should be
 
 ## What the repository provides
 
-The main workflows cover training-only bidirectional reconstruction, IDS evaluation, CTGAN/TabDDPM/SMOTE comparison, ablation, duplication checks, nearest-neighbor distances, and matched resampling. Supporting reference notebooks preserve selected historical and exploratory implementations. Each notebook has a descriptive filename and its own input configuration.
-
-The files are curated from the supplied experimental notebooks. Table associations below are based on saved outputs and configuration evidence. The workflows were checked for syntax and embedded-worker integrity, without rerunning model training. The available code does not yet cover every manuscript table from raw-data preprocessing through final reporting; see [Provenance and remaining confirmations](docs/PROVENANCE.md).
+The main workflows cover synthetic data generation using bidirectional reconstruction, validation using statistical measures and similarity scores, IDS evaluation, comparisons with CTGAN, TabDDPM, and SMOTE, ablation studies, duplication checks, nearest-neighbor distance analysis, and matched resampling. Supporting reference notebooks preserve selected historical and exploratory implementations.
 
 ## Repository contents
 
@@ -104,8 +102,6 @@ jupyter lab
 
 Open a notebook from `workflows/` and select the **BMRM SCADA** kernel. The first code cell resolves paths to the repository root. Check the settings cell before running later cells. Use **Restart Kernel and Run All Cells** for a fresh execution, unless intentionally resuming a supported cached run.
 
-Environment capture describes the runtime being used now. It does not recover missing versions from an earlier experiment.
-
 ## Step 5 — Run BMRM reconstruction and resource profiling
 
 Open [bmrm_training_and_resource_profiling.ipynb](workflows/bmrm_training_and_resource_profiling.ipynb).
@@ -154,8 +150,6 @@ Open [reconstruction_and_partition_ablation.ipynb](workflows/reconstruction_and_
 4. Run the random-partition bidirectional reconstruction comparison.
 5. Export the comparison metrics, prepared-CV results, and input/software manifest.
 
-The full-BMRM row is retained from a saved balanced run. Training sizes and fitting conditions differ between configurations, so interpret this as the documented configuration comparison. Exact dataset templates matter.
-
 ## Step 9 — Check duplication, proximity, and matched resampling
 
 Open [duplication_nearest_neighbors_and_resampling.ipynb](workflows/duplication_nearest_neighbors_and_resampling.ipynb), the selected candidate for **Table 17** and supporting diagnostics.
@@ -190,16 +184,7 @@ When preparing a code commit, clear notebook outputs so displayed data and stale
 
 ## Evaluation scope
 
-The supplied real split uses 57,658 training and 14,415 test records, with 116 measurements and `Label` (normal 0, attack 1). Recorded CSV values are consistent with MinMax scaling fitted on the combined cleaned real data. IDS cross-validation is applied after augmentation datasets are prepared, so these folds do not independently evaluate generator fitting. Test records are used for real-data evaluation according to each workflow. The historical reference notebook reads a full-data file, while the profiling notebook explicitly reads training data only. See [PROVENANCE.md](docs/PROVENANCE.md) for the distinction and the author confirmations needed before claiming exact end-to-end reproduction.
+The supplied real split uses 57,658 training and 14,415 test records, with 116 measurements and `Label` (normal 0, attack 1). Recorded CSV values are consistent with MinMax scaling fitted on the combined cleaned real data. IDS cross-validation is applied after augmentation datasets are prepared, so these folds do not independently evaluate generator fitting. Test records are used for real-data evaluation according to each workflow. The historical reference notebook reads a full-data file, while the profiling notebook explicitly reads training data only. 
 
-Three seeds in the matched-resampling workflow vary IDS evaluation and resampling while holding saved BMRM samples fixed. These runs do not measure uncertainty across independently fitted BMRM generators. The ablation comparison retains a saved full-BMRM reference and differing generator/training conditions.
+Three seeds in the matched-resampling workflow vary IDS evaluation and resampling while holding saved BMRM samples fixed. The ablation comparison retains a saved full-BMRM reference and differing generator/training conditions.
 
-## Validation and publication
-
-```bash
-python scripts/validate_repository.py
-```
-
-Validation parses every notebook and embedded worker and checks packaging and notebook hygiene. Training, generation, and manuscript-table regeneration were not executed when preparing this release. Missing workflow coverage and software records are listed in [PROVENANCE.md](docs/PROVENANCE.md).
-
-The repository package is ready for author review and upload. See [PUBLISHING.md](docs/PUBLISHING.md) for GitHub instructions. A public repository URL has not yet been established. Choose an appropriate license for the authors' code before public release. The bundled upstream TabDDPM code retains its MIT license in [TABDDPM_LICENSE.md](docs/TABDDPM_LICENSE.md).
