@@ -1,0 +1,129 @@
+{
+  "selected": [
+    {
+      "source_filename": "BMRM_Generator_Final_Time_RAM.ipynb",
+      "source_sha256": "292cb7ed434dd79a5ea399c0b98a3bfdf81a5052434c54e8e1f34f7b3e3eb1b2",
+      "repository_path": "workflows/bmrm_training_and_resource_profiling.ipynb",
+      "repository_sha256": "352bda708e3564112996a6118f48d7117df543b8ee0f4e57820e85178d730c04",
+      "purpose": "Training-only MOR/RMOR reconstruction using a fixed 70/46 partition. Separate profiling run, rather than a full dependency-learning rerun.",
+      "changes": [
+        "Cleared execution outputs, counts, attachments, and widget metadata; added repository launch instructions.",
+        "Removed machine-specific path examples.",
+        "Restored the metadata-export block from a commented Markdown heading to a code cell; fitting and sampling code unchanged."
+      ]
+    },
+    {
+      "source_filename": "Tables_11_12_AUC_Time_Memory_Reviewer 2 Comment 3.ipynb",
+      "source_sha256": "3cba3ea9e5df56807884c367ccc735e64ea3bd2349de72ea5add88bd182bf15d",
+      "repository_path": "workflows/ids_baseline_and_bmrm_augmentation.ipynb",
+      "repository_sha256": "5e3f71699d0d7c08fc1c35622097ade851b616ff458a947db42e59d3f7b5a45b",
+      "purpose": "Tables 11\u201312 candidate. Saved seed-42 outputs match the manuscript accuracy 0.9545, AUC 0.9952, FPR 0.0149 and FNR 0.0582.",
+      "changes": [
+        "Cleared execution outputs, counts, attachments, and widget metadata; added repository launch instructions.",
+        "Removed machine-specific path examples."
+      ]
+    },
+    {
+      "source_filename": "Tables_13_14_CTGAN_Diffusion_SMOTE.ipynb",
+      "source_sha256": "cd85cb6301a1bfe6c232cc8ebdb45e80b091dbff824f4a96a5c570a6fa55876f",
+      "repository_path": "workflows/generator_comparison_and_ids_resources.ipynb",
+      "repository_sha256": "fe9ec797dc367459b9a8f314ee4544fbdbc2c6e92cfc185a5d3437ab96cd6274",
+      "purpose": "Tables 13\u201314 candidate. Includes CTGAN, upstream numerical TabDDPM, imbalanced-learn SMOTE, and saved BMRM datasets. Saved outputs match the manuscript RF comparison.",
+      "changes": [
+        "Cleared execution outputs, counts, attachments, and widget metadata; added repository launch instructions.",
+        "Removed machine-specific path examples.",
+        "Disabled automatic package installation; observed run versions are documented separately from fallback install hints."
+      ]
+    },
+    {
+      "source_filename": "BMRM_Comment4_Exact_Data_Evaluation.ipynb",
+      "source_sha256": "401a06360736595a064d34c21d115ee58d4b652e1833b4349689c4ab68b74089",
+      "repository_path": "workflows/duplication_nearest_neighbors_and_resampling.ipynb",
+      "repository_sha256": "78431a9eae61f00a6428aae0480a5042c1402ae057cdee88ae0d3082db9e4b8c",
+      "purpose": "Table 17 candidate. Evaluates the exact saved synthetic files, duplicates, nearest-training distances, and matched resampling across seeds 42/123/2026.",
+      "changes": [
+        "Cleared execution outputs, counts, attachments, and widget metadata; added repository launch instructions.",
+        "Removed machine-specific path examples."
+      ]
+    },
+    {
+      "source_filename": "Ablation_BMRM_TH08_NormalMix_Comparison.ipynb",
+      "source_sha256": "5610c14d33b7ed690ce53c4275541857f0846e35645d8f50328a851428460a46",
+      "repository_path": "workflows/reconstruction_and_partition_ablation.ipynb",
+      "repository_sha256": "3915ffa347ccdb671a8fa842ee748ca6b18d98fbe8d7a5500fdd6f6e782d9057",
+      "purpose": "Table 16 candidate. Preserves the saved full-BMRM reference and evaluates three variants. Saved random-partition accuracy is 0.8773, matching the manuscript.",
+      "changes": [
+        "Cleared execution outputs, counts, attachments, and widget metadata; added repository launch instructions.",
+        "Removed machine-specific path examples."
+      ]
+    },
+    {
+      "source_filename": "Proposed_Algorithm_Comprehensive_Assessment.ipynb",
+      "source_sha256": "c37d1880856f902c7a93b60a223f6573f332879f30cb2378012b223050c942f9",
+      "repository_path": "workflows/synthetic_fidelity_and_ids_assessment.ipynb",
+      "repository_sha256": "c315a0f3a1e70d07d9d53d1bb664f09201e9ee287f63161173b5c576c80f12d6",
+      "purpose": "Additional saved-sample quality workflow. Per-feature distances, discriminator similarity, nearest neighbors and TSTR/TRTR classifiers. Exact correspondence to Tables 3\u201310 is unconfirmed.",
+      "changes": [
+        "Cleared execution outputs, counts, attachments, and widget metadata; added repository launch instructions.",
+        "Removed machine-specific path examples."
+      ]
+    },
+    {
+      "source_filename": "Final_Existing_Synthetic_Similarity_Evaluation.ipynb",
+      "source_sha256": "cc04b37f9a205f1f211f0d6d9ca886010e52e5689cf5b5b99dbc4d958aaa4701",
+      "repository_path": "workflows/saved_generator_similarity.ipynb",
+      "repository_sha256": "98e04e872463f49ada6647f2af9a9b8d091df25c96bd6f2df1ff7a2bbf773669",
+      "purpose": "RF origin-discriminator comparison of existing baseline CSVs. No generation; no saved execution outputs in supplied notebook.",
+      "changes": [
+        "Cleared execution outputs, counts, attachments, and widget metadata; added repository launch instructions.",
+        "Removed machine-specific path examples."
+      ]
+    },
+    {
+      "source_filename": "Similarity Index_Generators_Comprehensive_Assessment.ipynb",
+      "source_sha256": "f459c929bebecb71954715e7e2e3a8b704ee382d9a67a69f990e3e1e43155d6d",
+      "repository_path": "reference/feature_group_similarity_diagnostics.ipynb",
+      "repository_sha256": "2e7a35f2bbba25e98834880c65600fb0ab35f6dfe7322cff3886fdaf2597f7b2",
+      "purpose": "Optional per-feature and group diagnostics on training data. Different evaluation target from the main class-wise origin discriminator.",
+      "changes": [
+        "Cleared execution outputs, counts, attachments, and widget metadata; added repository launch instructions.",
+        "Removed machine-specific path examples."
+      ]
+    },
+    {
+      "source_filename": "CTGAN_SMOTE_DDPM_Similarity_Evaluation.ipynb",
+      "source_sha256": "d668a6999fce2b4b9ec43ebfd1e964701a0ccbef6dce3604df810d9294a3a241",
+      "repository_path": "reference/numerical_ddpm_baseline_prototype.ipynb",
+      "repository_sha256": "83bba94fe04719780497f2850f81a587e51c7123990397666afb226d878f0de9",
+      "purpose": "Optional prototype, with 50-epoch numerical DDPM. Distinct from the TabDDPM configuration used by the Tables 13\u201314 candidate; no saved execution outputs.",
+      "changes": [
+        "Cleared execution outputs, counts, attachments, and widget metadata; added repository launch instructions.",
+        "Removed machine-specific path examples.",
+        "Disabled in-notebook package installation; dependency setup is explicit."
+      ]
+    },
+    {
+      "source_filename": "EDARealSynTwoRegressModels4PMUFiinal-Copy1.ipynb",
+      "source_sha256": "879a29daf4f3fb9f255a76fedef9a0cda0584c83b8ed0812d95a51951ab1a2e3",
+      "repository_path": "reference/original_dependency_and_reconstruction.ipynb",
+      "repository_sha256": "30975e0e5b447be00e35d90d90fdd2dd77d2402f0fb374817863704fdd01e9f9",
+      "purpose": "Historical dependency-learning and reconstruction reference. Retains the original full-data source and manual class selection. Contains only the generation-stage cells (0\u201319). Provenance of saved manuscript synthetic files requires author confirmation.",
+      "changes": [
+        "Cleared execution outputs, counts, attachments, and widget metadata; added repository launch instructions.",
+        "Removed machine-specific path examples.",
+        "Retained cells 0\u201319 only, covering historical dependency learning and reconstruction. Omitted later exploratory dataset assembly."
+      ]
+    }
+  ],
+  "excluded": {
+    "EDARealSynTwoRegressModels4PMUFiinal.ipynb": "Older near-duplicate with a syntax error caused by pasted warning text and exploratory assembly. The Copy1 generation-stage cells are retained as a historical reference.",
+    "BMRM_Comment11_Minimal_Ablation_Study_Final.ipynb": "Alternative ablation implementation uses a different generation source/template. Retained candidate is the training-only TH08 normal-mixture comparison with matching saved accuracy.",
+    "BMRM_Comment11_TrainOnly_TH08_TH09.ipynb": "Requires pre-generated variant CSVs and an unfilled base-row count; no execution evidence.",
+    "BMRM_Comment11_TrainOnly_TH08_only.ipynb": "Requires pre-generated variant CSVs and an unfilled base-row count; no execution evidence.",
+    "BMRM_IDS_Reviewer_Evaluation.ipynb": "Imports a missing local bmrm_ids package and runs alternative weight-control studies; cannot be delivered as standalone.",
+    "Tables_11_12_AUC_Time_Memory.ipynb": "Three-seed variant. Selected single-seed revision matches the manuscript Table 12 metrics in saved outputs.",
+    "CTGAN_Synthetic_Generation_Similarity_IDS.ipynb": "Standalone alternative with different scenario construction and no saved outputs; CTGAN is already covered by selected Tables 13\u201314 workflow.",
+    "Diffusion_Synthetic_Generation_Similarity_IDS.ipynb": "Standalone 100-epoch custom numerical DDPM, distinct from manuscript TabDDPM and other DDPM settings; no saved outputs.",
+    "SMOTE_Synthetic_Generation_Similarity_IDS.ipynb": "Standalone class-wise nearest-neighbor interpolation alternative; main selected baseline uses imbalanced-learn SMOTE for the manuscript scenarios."
+  }
+}

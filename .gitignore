@@ -1,0 +1,22 @@
+# Local data and generated results
+/data/**
+!/data/README.md
+*.csv
+*.csv.gz
+*.xlsx
+*.parquet
+*.npy
+*.npz
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.zip
+results/
+*results*/
+synthetic_outputs/
+bmrm_train_only_*/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env

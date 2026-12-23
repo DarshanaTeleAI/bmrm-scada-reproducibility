@@ -1,0 +1,6 @@
+-r requirements.txt
+# Versions observed in the saved Tables 13–14 environment output.
+ctgan==0.12.1
+imbalanced-learn==0.14.2
+# Saved runtime reports 2.14.1+cpu. CPU/CUDA wheel availability depends on platform.
+torch==2.14.1

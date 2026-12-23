@@ -1,0 +1,15 @@
+# Core analysis requirements. Only scikit-learn has a verified recorded pin here.
+# Other versions must be recovered from original run manifests for exact replay.
+numpy
+pandas
+scipy
+scikit-learn==1.8.0
+joblib
+threadpoolctl
+psutil
+matplotlib
+seaborn
+jupyterlab
+nbformat
+nbconvert
+ipykernel
